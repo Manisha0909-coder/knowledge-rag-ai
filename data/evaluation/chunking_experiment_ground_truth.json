@@ -1,0 +1,26 @@
+[
+  {
+    "query": "How many days do employees have to submit reimbursement claims?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_1"]
+  },
+  {
+    "query": "Who approves late reimbursement claims?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_1"]
+  },
+  {
+    "query": "Who reviews reimbursement claims?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_2"]
+  },
+  {
+    "query": "Which receipts are required for reimbursement?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_3"]
+  },
+  {
+    "query": "When are approved reimbursement claims paid?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_4"]
+  },
+  {
+    "query": "Where should employees submit reimbursement requests?",
+    "relevant_chunk_ids": ["chunking_experiment.txt_0"]
+  }
+]

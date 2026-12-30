@@ -1,0 +1,25 @@
+[
+    {
+        "query": "How many vacation days do employees get?",
+        "relevant_chunk_ids": ["employee_policy.txt_0"]
+    },
+    {
+        "query": "When is a medical certificate required?",
+        "relevant_chunk_ids": ["employee_policy.txt_1"]
+    },
+    {
+        "query": "Who approves employee leave requests?",
+        "relevant_chunk_ids": ["employee_policy.txt_2"]
+    },
+    {
+        "query": "Are public holidays provided to employees?",
+        "relevant_chunk_ids": ["employee_policy.txt_3"]
+    },
+    {
+        "query": "What types of leave are available to employees?",
+        "relevant_chunk_ids": [
+            "employee_policy.txt_0",
+            "employee_policy.txt_1"
+        ]
+}
+]
